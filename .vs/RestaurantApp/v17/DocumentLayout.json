@@ -1,0 +1,431 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\RestaurantApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\usuario\\restaurantapp\\restaurantapp\\formrestaurants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formrestaurants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formrestaurants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formrestaurants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formmenus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formmenus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formdishes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formdishes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formcomposedish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formcomposedish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formmenus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formmenus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formcomposedish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formcomposedish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formcomposedish.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formcomposedish.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formdishes.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formdishes.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\formdishes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\formdishes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\migrations\\202512311346317_updateschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\migrations\\202512311346317_updateschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\restaurantcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\migrations\\202512301717039_updatemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\migrations\\202512301717039_updatemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|C:\\Users\\Usuario\\RestaurantApp\\restaurantapp\\migrations\\202512301426382_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3D0FC70-1238-458D-A8B4-C2F7820523D0}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\migrations\\202512301426382_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Menu.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Menu.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Menu.cs",
+              "RelativeToolTip": "RestaurantApp\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:08:12.426Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormComposeDish.resx",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormComposeDish.resx",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormComposeDish.resx",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormComposeDish.resx",
+              "RelativeToolTip": "RestaurantApp\\FormComposeDish.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-02T15:37:05.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormDishes.resx",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormDishes.resx",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormDishes.resx",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormDishes.resx",
+              "RelativeToolTip": "RestaurantApp\\FormDishes.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-02T15:36:58.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "202512311346317_UpdateSchema.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Migrations\\202512311346317_UpdateSchema.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Migrations\\202512311346317_UpdateSchema.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Migrations\\202512311346317_UpdateSchema.cs",
+              "RelativeToolTip": "RestaurantApp\\Migrations\\202512311346317_UpdateSchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T13:46:36.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormMain.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormMain.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormMain.cs",
+              "RelativeToolTip": "RestaurantApp\\FormMain.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T12:55:33.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormMain.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormMain.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormMain.cs [Design]",
+              "RelativeToolTip": "RestaurantApp\\FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T12:52:40.93Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormIngredient.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormIngredient.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormIngredient.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormIngredient.cs",
+              "RelativeToolTip": "RestaurantApp\\FormIngredient.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:33:58.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormIngredient.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormIngredient.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormIngredient.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormIngredient.cs [Design]",
+              "RelativeToolTip": "RestaurantApp\\FormIngredient.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T10:19:32.887Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormComposeDish.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormComposeDish.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormComposeDish.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormComposeDish.cs",
+              "RelativeToolTip": "RestaurantApp\\FormComposeDish.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAArwCEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T20:47:35.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormComposeDish.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormComposeDish.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormComposeDish.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormComposeDish.cs [Design]",
+              "RelativeToolTip": "RestaurantApp\\FormComposeDish.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T20:44:28.996Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "202512301717039_UpdateModels.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Migrations\\202512301717039_UpdateModels.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Migrations\\202512301717039_UpdateModels.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Migrations\\202512301717039_UpdateModels.cs",
+              "RelativeToolTip": "RestaurantApp\\Migrations\\202512301717039_UpdateModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T17:17:15.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormDishes.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormDishes.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormDishes.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormDishes.cs",
+              "RelativeToolTip": "RestaurantApp\\FormDishes.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIAwwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T16:45:34.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormDishes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormDishes.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormDishes.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormDishes.cs [Design]",
+              "RelativeToolTip": "RestaurantApp\\FormDishes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T16:41:27.739Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormMenus.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormMenus.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormMenus.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormMenus.cs",
+              "RelativeToolTip": "RestaurantApp\\FormMenus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T15:59:21.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormMenus.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormMenus.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormMenus.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormMenus.cs [Design]",
+              "RelativeToolTip": "RestaurantApp\\FormMenus.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T15:55:27.624Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "202512301426382_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Migrations\\202512301426382_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Migrations\\202512301426382_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Migrations\\202512301426382_InitialCreate.cs",
+              "RelativeToolTip": "RestaurantApp\\Migrations\\202512301426382_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:27:24.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\AppDbContext.cs",
+              "RelativeToolTip": "RestaurantApp\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA7wBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:21:39.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormRestaurants.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormRestaurants.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormRestaurants.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormRestaurants.cs",
+              "RelativeToolTip": "RestaurantApp\\FormRestaurants.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAArwEcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:17:40.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormRestaurants.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormRestaurants.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\FormRestaurants.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\FormRestaurants.cs [Design]",
+              "RelativeToolTip": "RestaurantApp\\FormRestaurants.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:13:02.832Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\App.config",
+              "RelativeDocumentMoniker": "RestaurantApp\\App.config",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\App.config",
+              "RelativeToolTip": "RestaurantApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-30T14:10:46.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RestaurantContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\RestaurantContext.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantContext.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\RestaurantContext.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:10:20.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Ingredient.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Ingredient.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Ingredient.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Ingredient.cs",
+              "RelativeToolTip": "RestaurantApp\\Ingredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:09:17.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Dish.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Dish.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Dish.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Dish.cs",
+              "RelativeToolTip": "RestaurantApp\\Dish.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:08:44.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Restaurant.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Restaurant.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Restaurant.cs",
+              "RelativeToolTip": "RestaurantApp\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:07:40.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\RestaurantApp\\RestaurantApp\\Program.cs",
+              "RelativeToolTip": "RestaurantApp\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T14:04:50.576Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
